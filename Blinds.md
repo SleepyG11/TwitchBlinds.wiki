@@ -1,4 +1,3 @@
-## Blinds in mod
 - **The Banana** - 1 in 6 chance to replace Joker with Gros Michel
 - **The Blank** - Does nothing?
     - No score requirements, no money reward
