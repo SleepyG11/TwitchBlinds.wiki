@@ -34,10 +34,12 @@
     - Command usage: `toggle <joker position>`, once per user
     - i.e. add Pinned sticker
 - **The Precision** - Only 5 cards can be discarded
-- **The Eraser** - Chat can select which Joker will be copied after boss defeat
+- **The Sketch** - Chat can select which Joker will be copied after boss defeat
     - Command usage: `target <joker position>`, once per user
     - Most-voted Joker will be copied
 - **The Sparkle** - Redeems Magic Trick and Illusion
 - **The Taxes** - Current Jokers became Rental
 - **The Trash Can** - All scored cards are removed from the deck
 - **The Taxes** - Current Jokers became Perishable
+- **The Voice of God** - To prove your love and devotion, I require a sacrifice!
+    - <details><summary>Effect</summary>Create pinned eternal negative Ceremonial Dagger</details>
