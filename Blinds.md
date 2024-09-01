@@ -8,8 +8,6 @@
 - **The Chisel** - First [most played poker hand] does not score
 - **The Circus** - The show is about to begin!
     - <details><summary>Effect</summary>Create eternal negative Showman</details>
-- **The Hourglass** - Hurry up!
-    - Score requirements increases over time
 - **The Eraser** - Chat can select which Joker will be destroyed after boss defeat
     - Command usage: `target <joker position>`, once per user
     - Most-voted Joker will be erased
@@ -18,12 +16,12 @@
 - **The Flashlight** - All cards are face down, Chat can flip them
     - Command usage: `toggle <card position>`, once per user
 - **The Greed** - No shop after this blind
+- **The Hourglass** - Hurry up!
+    - Score requirements increases over time
 - **The Incrementor** - Chat can start counting to increase blind size
     - Command usage: `count <number>`, multiple use
     - Correct counting: 1, 2, 3, 4...
     - Incorrect number will reset blind size and counter
-- **The Voice of God** - To prove your love and devotion, I require a sacrifice!
-    - <details><summary>Effect</summary>Create pinned eternal negative Ceremonial Dagger</details>
 - **The Jimbo** - Hey, look! It's a Jimbo!
     - <details><summary>Effect</summary>Create eternal Jimbo</details>
 - **The Lock** - Chat can add or remove eternal sticker on Jokers
