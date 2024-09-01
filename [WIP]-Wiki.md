@@ -1,0 +1,46 @@
+## Blinds in mod
+- **The Banana** - 1 in 6 chance to replace Joker with Gros Michel
+- **The Blank** - Does nothing?
+    - No score requirements, no money reward
+    - And... does nothing?
+        - <details><summary>Actually it does!</summary>1 in 1000 chance to ???</details>
+- **The Chaos** - Chat can select or deselect cards
+    - Command usage: `toggle <card position>`, multiple use
+- **The Chisel** - First [most played poker hand] does not score
+- **The Circus** - The show is about to begin!
+    - <details><summary>Effect</summary>Create eternal negative Showman</details>
+- **The Hourglass** - Hurry up!
+    - Score requirements increases over time
+- **The Eraser** - Chat can select which Joker will be destroyed after boss defeat
+    - Command usage: `target <joker position>`, once per user
+    - Most-voted Joker will be erased
+- **The Expiration Date** - All food Jokers are out of expiration date
+    - i.e. will be destroyed
+- **The Flashlight** - All cards are face down, Chat can flip them
+    - Command usage: `toggle <card position>`, once per user
+- **The Greed** - No shop after this blind
+- **The Incrementor** - Chat can start counting to increase blind size
+    - Command usage: `count <number>`, multiple use
+    - Correct counting: 1, 2, 3, 4...
+    - Incorrect number will reset blind size and counter
+- **The Voice of God** - To prove your love and devotion, I require a sacrifice!
+    - <details><summary>Effect</summary>Create pinned eternal negative Ceremonial Dagger</details>
+- **The Jimbo** - Hey, look! It's a Jimbo!
+    - <details><summary>Effect</summary>Create eternal Jimbo</details>
+- **The Lock** - Chat can add or remove eternal sticker on Jokers
+    - Command usage: `toggle <joker position>`, once per user
+- **The Misstock** - Chat can select which single card type will appear in next shop
+    - Command usage: `vote <variant>`, once per user
+    - Available variants: `Planets`, `Tarots`, `Booster Packs`, `Spectrals`, `Jokers`, `Enhanced Cards`
+- **The Moon** - Redeems Planet Merchant and Planet Tycoon
+- **The Pin** - Chat can pin or unpin Jokers
+    - Command usage: `toggle <joker position>`, once per user
+    - i.e. add Pinned sticker
+- **The Precision** - Only 5 cards can be discarded
+- **The Eraser** - Chat can select which Joker will be copied after boss defeat
+    - Command usage: `target <joker position>`, once per user
+    - Most-voted Joker will be copied
+- **The Sparkle** - Redeems Magic Trick and Illusion
+- **The Taxes** - Current Jokers became Rental
+- **The Trash Can** - All scored cards are removed from the deck
+- **The Taxes** - Current Jokers became Perishable
