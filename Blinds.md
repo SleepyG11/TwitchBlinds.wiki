@@ -12,11 +12,11 @@
 - **The Lock** - Chat can add or remove eternal sticker on Jokers
     - Command usage: `toggle <joker position>`, once per user
 - **The Misstock** - Chat can select which single card type will appear in next shop
-    - Command usage: `vote <variant>`, once per user
+    - Command usage: `vote <variant index>`, once per user
     - Available variants: `Planets`, `Tarots`, `Booster Packs`, `Spectrals`, `Jokers`, `Enhanced Cards`
 - **Nope!** - Nope!
-    - Do Nope!
     - Nope! usage: `nope`, multiple Nope!
+    - Do Nope!
 - **The Pin** - Chat can pin or unpin Jokers
     - Command usage: `toggle <joker position>`, once per user
     - i.e. add Pinned sticker
