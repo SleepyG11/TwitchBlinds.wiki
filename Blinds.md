@@ -14,6 +14,9 @@
 - **The Misstock** - Chat can select which single card type will appear in next shop
     - Command usage: `vote <variant>`, once per user
     - Available variants: `Planets`, `Tarots`, `Booster Packs`, `Spectrals`, `Jokers`, `Enhanced Cards`
+- **Nope!** - Nope!
+    - Do Nope!
+    - Nope! usage: `nope`, multiple Nope!
 - **The Pin** - Chat can pin or unpin Jokers
     - Command usage: `toggle <joker position>`, once per user
     - i.e. add Pinned sticker
@@ -36,6 +39,9 @@
     - Score requirements increases over time
 - **The Jimbo** - Hey, look! It's a Jimbo!
     - <details><summary>Effect</summary>Create eternal Jimbo</details>
+- **The Lucky Wheel** - 1 in 4 chance to add or replace edition on all Jokers, or Nope!
+    - Negative edition on Jokers will be replaced too
+    - Negative edition included in pool
 - **The Moon** - Redeems Planet Merchant and Planet Tycoon
 - **The Precision** - Only 5 cards can be discarded
 - **The Sparkle** - Redeems Magic Trick and Illusion
@@ -44,3 +50,4 @@
 - **The Taxes** - Current Jokers became Perishable
 - **The Voice of God** - To prove your love and devotion, I require a sacrifice!
     - <details><summary>Effect</summary>Create pinned eternal negative Ceremonial Dagger</details>
+
