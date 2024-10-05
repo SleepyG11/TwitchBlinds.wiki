@@ -47,7 +47,7 @@
 - **The Sparkle** - Redeems Magic Trick and Illusion
 - **The Taxes** - Current Jokers became Rental
 - **The Trash Can** - All scored cards are removed from the deck
-- **The Taxes** - Current Jokers became Perishable
+- **The Vaporation** - Current Jokers became Perishable
 - **The Voice of God** - To prove your love and devotion, I require a sacrifice!
     - <details><summary>Effect</summary>Create pinned eternal negative Ceremonial Dagger</details>
 
