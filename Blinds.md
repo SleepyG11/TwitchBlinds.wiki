@@ -25,6 +25,7 @@
 - **The Time Spiral** - Chat can move in time
     - Command usage: `vote <variant index>`, once per user
     - Available variants: +1 ante, -1 ante, one of: +2 antes or -2 antes
+### Final blinds
 - **Plum Hammer** - Chat can add or remove debuff on Jokers
     - Command usage: `toggle <joker position>`, once per user
 
