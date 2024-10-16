@@ -22,6 +22,11 @@
     - i.e. add Pinned sticker
 - **The Sketch** - Chat can select which Joker will be copied after boss defeat
     - Command usage: `target <joker position>`, once per user
+- **The Time Spiral** - Chat can move in time
+    - Command usage: `vote <variant index>`, once per user
+    - Available variants: +1 ante, -1 ante, one of: +2 antes or -2 antes
+- **Plum Hammer** - Chat can add or remove debuff on Jokers
+    - Command usage: `toggle <joker position>`, once per user
 
 ## Non-interactive blinds
 - **The Banana** - 1 in 6 chance to replace Joker with Gros Michel
