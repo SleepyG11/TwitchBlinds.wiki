@@ -51,7 +51,7 @@
 - **The Moon** - Redeems Planet Merchant and Planet Tycoon
 - **The Precision** - Only 5 cards can be discarded
 - **The Sparkle** - Redeems Magic Trick and Illusion
-- **The Taxes** - Current Jokers became Rental
+- **The Taxes** - Each Joker have 1 in 2 chance to became Rental
 - **The Trash Can** - All scored cards are removed from the deck
 - **The Vaporation** - Current Jokers became Perishable
 - **The Voice of God** - To prove your love and devotion, I require a sacrifice!
