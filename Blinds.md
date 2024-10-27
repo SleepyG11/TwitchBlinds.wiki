@@ -1,59 +1,58 @@
 ## Interactive blinds
-- **The Chaos** - Chat can select or deselect cards
+- **The Chaos** - The Chat can select and deselect cards
     - Command usage: `toggle <card position>`, multiple use
-- **The Eraser** - Chat can select which Joker will be destroyed after boss defeat
-    - Command usage: `target <joker position>`, once per user
-- **The Flashlight** - All cards are face down, Chat can flip them
-    - Command usage: `toggle <card position>`, once per user
-- **The Incrementor** - Chat can start counting to increase blind size
+- **The Eraser** - On Blind win, a Joker chosen by the Chat will be destroyed
+    - Command usage: `target <joker position>`, once per chatter
+- **The Flashlight** - All cards drawn face down, only the Chat can flip them
+    - Command usage: `toggle <card position>`, once per chatter
+- **The Incrementor** - The Chat can start counting to increase the blind's size
     - Command usage: `count <number>`, multiple use
-    - Correct counting: 1, 2, 3, 4...
+    - Correct counting: `count 1`, `count 2`, `count 3`, `count 4`...
     - Incorrect number will reset blind size and counter
-- **The Lock** - Chat can add or remove eternal sticker on Jokers
-    - Command usage: `toggle <joker position>`, once per user
+- **The Lock** - The Chat can add and remove eternal stickers on Jokers
+    - Command usage: `toggle <joker position>`, once per chatter
 - **The Misstock** - Chat can select which single card type will appear in next shop
-    - Command usage: `vote <variant index>`, once per user
+    - Command usage: `vote <variant index>`, once per chatter
     - Available variants: `Planets`, `Tarots`, `Booster Packs`, `Spectrals`, `Jokers`, `Enhanced Cards`
 - **Nope!** - Nope!
     - Nope! usage: `nope`, multiple Nope!
     - Do Nope!
-- **The Pin** - Chat can pin or unpin Jokers
-    - Command usage: `toggle <joker position>`, once per user
-    - i.e. add Pinned sticker
-- **The Sketch** - Chat can select which Joker will be copied after boss defeat
-    - Command usage: `target <joker position>`, once per user
-- **The Time Spiral** - Chat can move in time
-    - Command usage: `vote <variant index>`, once per user
+- **The Pin** - The Chat can pin and unpin Jokers
+    - Command usage: `toggle <joker position>`, once per chatter
+    - Pinned Joker: always left-most and cannot be moved
+- **The Sketch** - On Blind win, a Joker chosen by the Chat will be copied
+    - Command usage: `target <joker position>`, once per chatter
+- **The Time Spiral** - The Chat can move in time...
+    - Command usage: `vote <variant index>`, once per chatter
     - Available variants: +1 ante, -1 ante, one of: +2 antes or -2 antes
 ### Showdown blinds
-- **Plum Hammer** - Chat can add or remove debuff on Jokers
-    - Command usage: `toggle <joker position>`, once per user
+- **Plum Hammer** - The Chat can add or remove debuff on Jokers
+    - Command usage: `toggle <joker position>`, once per chatter
 
 ## Non-interactive blinds
-- **The Banana** - 1 in 6 chance to replace Joker with Gros Michel
+- **The Banana** - Each Joker has a 1 in 6 chance to be replaced with Gros Michel
 - **The Blank** - Does nothing?
     - No score requirements, no money reward
-    - And... does nothing?
-        - <details><summary>Actually it does!</summary>1 in 1000 chance to ???</details>
-- **The Chisel** - First [most played poker hand] does not score
+- **The Chisel** - The first [most played poker hand] does not score
 - **The Circus** - The show is about to begin!
-    - <details><summary>Effect</summary>Create eternal negative Showman</details>
-- **The Expiration Date** - All food Jokers are out of expiration date
-    - i.e. will be destroyed
-- **The Greed** - No shop after this blind
+    - Create eternal negative Showman
+- **The Expiration Date** - All food Jokers are out-of-date
+- **The Greed** - Skip the next shop
 - **The Hourglass** - Hurry up!
     - Score requirements increases over time
 - **The Jimbo** - Hey, look! It's a Jimbo!
-    - <details><summary>Effect</summary>Create eternal Jimbo</details>
-- **The Lucky Wheel** - 1 in 4 chance to add or replace edition on all Jokers, or Nope!
-    - Negative edition on Jokers will be replaced too
+    - Create eternal Jimbo
+- **The Lucky Wheel** - 1 in 4 chance to change edition on all Jokers
+    - Negative edition will be replaced too
     - Negative edition included in pool
-- **The Moon** - Redeems Planet Merchant and Planet Tycoon
-- **The Precision** - Only 5 cards can be discarded
-- **The Sparkle** - Redeems Magic Trick and Illusion
-- **The Taxes** - Each Joker have 1 in 2 chance to became Rental
+- **The Moon** - The Chat has bestowed the Planet vouchers unto you
+    - Redeems Planet Merchant and Planet Tycoon
+- **The Precision** - Discards must contain 5 cards
+- **The Sparkle** - The Chat has bestowed the Magic Trick and Illusion vouchers unto you
+    - Redeems Magic Trick and Illusion
+- **The Taxes** - Each Joker has a 1 in 2 chance to become Rental
 - **The Trash Can** - All scored cards are removed from the deck
-- **The Vaporation** - Current Jokers became Perishable
+- **The Vaporation** - Current Jokers will become Perishable
 - **The Voice of God** - To prove your love and devotion, I require a sacrifice!
-    - <details><summary>Effect</summary>Create pinned eternal negative Ceremonial Dagger</details>
+    - Create pinned eternal negative Ceremonial Dagger
 
