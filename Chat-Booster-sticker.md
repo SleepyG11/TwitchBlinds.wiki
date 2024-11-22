@@ -19,11 +19,15 @@ One of the following modes will be selected:
 
     Then, chat can vote for cards in hand. Max possible amount of cards will be selected as targets for consumable, prioritizing most-voted.
 
+    Command usage: `target <card position>`, once per chatter.
+
     - Skipping Booster Pack cannot prevent interaction
 
 2. ### Consumable to use
     Chat can vote for 1 out of 4 consumables to use. Each consumable are 85% Tarot card, 15% Spectral card. In ante 3+, `Hex` and `Ankh` cannot appear.
     If selected consumable required targets, max possible amount of cards will be selected randomly.
 
+    Command usage: `target <card position>`, once per chatter.
+
     - Skipping Booster Pack cannot prevent interaction
-    - Consumable will be used even if in normal circumstances it can't. For example, `Emperor` or `Wraith` will be used even when no available Joker slots.
+    - Consumable will be used even if in normal circumstances it can't. For example, `Judgement` or `Wraith` will be used even when no available Joker slots.
