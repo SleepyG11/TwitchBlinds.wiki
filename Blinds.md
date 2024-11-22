@@ -78,6 +78,7 @@
 - **The Vaporation** - Current Jokers will become Perishable
     - Min ante: 3
     - Like Vanilla, scalable Jokers can't be Perishable
+    - Like Vanilla, can't be applied on Jokers with Eternal sticker
 - **The Voice of God** - To prove your love and devotion, I require a sacrifice!
     - Antes: 4-6
     - Create pinned eternal negative Ceremonial Dagger
