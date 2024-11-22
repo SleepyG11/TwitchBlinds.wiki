@@ -1,48 +1,69 @@
 ## Interactive blinds
-- **The Chaos** - The Chat can select and deselect cards
+- **The Chaos** - Chat can select and deselect cards
+    - Min ante: 2
     - Command usage: `toggle <card position>`, multiple use
+    - More than 5 cards can be selected. Hand can't be submitted, but discard can.
 - **The Eraser** - On Blind win, a Joker chosen by the Chat will be destroyed
+    - Min ante: 2
     - Command usage: `target <joker position>`, once per chatter
 - **The Flashlight** - All cards drawn face down, only the Chat can flip them
-    - Command usage: `toggle <card position>`, once per chatter
+    - Command usage: `toggle <card position>`, twice per chatter
 - **The Incrementor** - The Chat can start counting to increase the blind's size
     - Command usage: `count <number>`, multiple use
     - Correct counting: `count 1`, `count 2`, `count 3`, `count 4`...
     - Incorrect number will reset blind size and counter
 - **The Lock** - The Chat can add and remove eternal stickers on Jokers
+    - Min ante: 2
     - Command usage: `toggle <joker position>`, once per chatter
+    - Like Vanilla, can't be applied on Jokers with Perishable sticker
 - **The Misstock** - Chat can select which single card type will appear in next shop
     - Command usage: `vote <variant index>`, once per chatter
     - Available variants: `Planets`, `Tarots`, `Booster Packs`, `Spectrals`, `Jokers`, `Enhanced Cards`
+    - Shop reroll keep selected card type 
 - **Nope!** - Nope!
     - Nope! usage: `nope`, multiple Nope!
-    - Do Nope!
+    - Do Nope! Never lucky!
+    - Also change Blind size from `1.5 * base` to `6 * base` on every Nope! Oh dang it!
 - **The Pin** - The Chat can pin and unpin Jokers
+    - Min ante: 2
     - Command usage: `toggle <joker position>`, once per chatter
     - Pinned Joker: always left-most and cannot be moved
 - **The Sketch** - On Blind win, a Joker chosen by the Chat will be copied
+    - Min ante: 2
     - Command usage: `target <joker position>`, once per chatter
 - **The Time Spiral** - The Chat can move in time...
+    - Antes: 4-5
+    - Can appear only once in run
     - Command usage: `vote <variant index>`, once per chatter
-    - Available variants: +1 ante, -1 ante, one of: +2 antes or -2 antes
+    - Available variants: +1 ante, -1 ante, one of: -2 antes (2 in 3) or +2 antes (1 in 3)
 ### Showdown blinds
-- **Plum Hammer** - The Chat can add or remove debuff on Jokers
+- **Plum Hammer** - Chat can add or remove up to 3 debuffs on Jokers
     - Command usage: `toggle <joker position>`, once per chatter
+    - When debuff limit reached, in order to apply new debuff, one should be removed first
 
 ## Non-interactive blinds
 - **The Banana** - Each Joker has a 1 in 6 chance to be replaced with Gros Michel
+    - Min ante: 2
 - **The Blank** - Does nothing?
+    - Max ante: 4
     - No score requirements, no money reward
 - **The Chisel** - The first [most played poker hand] does not score
+    - Min ante: 2
 - **The Circus** - The show is about to begin!
-    - Create eternal negative Showman
+    - Create eternal negative Showman, no room required
+    - More rare than other blinds
 - **The Expiration Date** - All food Jokers are out-of-date
 - **The Greed** - Skip the next shop
 - **The Hourglass** - Hurry up!
+    - Min ante: 2
     - Score requirements increases over time
+    - Grow speed: `0.08 * base` every second.
+    - Starts at `2 * base`. After 25 seconds size will be `4 * base`, equal to **The Wall**. After 50 seconds size will be `6 * base`, equal to **Violet Vessel** and grow stop.
 - **The Jimbo** - Hey, look! It's a Jimbo!
-    - Create eternal Jimbo
+    - Create eternal Jimbo, no room required
+    - More rare than other blinds
 - **The Lucky Wheel** - 1 in 4 chance to change edition on all Jokers
+    - Definitely not rigged!
     - Negative edition will be replaced too
     - Negative edition included in pool
 - **The Moon** - The Chat has bestowed the Planet vouchers unto you
@@ -51,8 +72,16 @@
 - **The Sparkle** - The Chat has bestowed the Magic Trick and Illusion vouchers unto you
     - Redeems Magic Trick and Illusion
 - **The Taxes** - Each Joker has a 1 in 2 chance to become Rental
+    - Min ante: 3
 - **The Trash Can** - All scored cards are removed from the deck
+    - Min ante: 3
 - **The Vaporation** - Current Jokers will become Perishable
+    - Min ante: 3
+    - Like Vanilla, scalable Jokers can't be Perishable
 - **The Voice of God** - To prove your love and devotion, I require a sacrifice!
+    - Antes: 4-6
     - Create pinned eternal negative Ceremonial Dagger
+    - More rare than other blinds
+
+  
 
