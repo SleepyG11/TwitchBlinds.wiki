@@ -11,6 +11,7 @@
 - **The Incrementor** - The Chat can start counting to increase the blind's size
     - Command usage: `count <number>`, multiple use
     - Correct counting: `count 1`, `count 2`, `count 3`, `count 4`...
+    - Blind size formula: `(2 + 0.5 * count) * base`
     - Incorrect number will reset blind size and counter
 - **The Lock** - The Chat can add and remove eternal stickers on Jokers
     - Min ante: 2
