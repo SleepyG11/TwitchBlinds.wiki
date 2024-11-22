@@ -2,7 +2,7 @@
 - **The Chaos** - Chat can select and deselect cards
     - Min ante: 2
     - Command usage: `toggle <card position>`, multiple use
-    - More than 5 cards can be selected. Hand can't be submitted, but discard can.
+    - More than 5 cards can be selected. Hand can't be submitted, but discards are.
 - **The Eraser** - On Blind win, a Joker chosen by the Chat will be destroyed
     - Min ante: 2
     - Command usage: `target <joker position>`, once per chatter
